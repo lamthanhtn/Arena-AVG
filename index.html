@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arena Multimedia — Khóa học Animation, VFX &amp; Gaming (AVG)</title>
+  <meta name="description" content="Biến ý tưởng trở thành hiện thực cùng khóa học Animation, VFX &amp; Gaming (AVG) tại Arena Multimedia." />
+
+  <!-- Google Fonts: Kanit & Bebas Neue -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <!-- Fixed Cyberpunk Background Pattern & Ambient Glows -->
+  <div class="bg-fixed" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow--1"></div>
+    <div class="bg-glow bg-glow--2"></div>
+    <div class="bg-glow bg-glow--3"></div>
+    <div class="bg-glow bg-glow--4"></div>
+    <div class="bg-glow bg-glow--5"></div>
+    <div class="bg-glow bg-glow--6"></div>
+  </div>
+
+  <!-- Side HUD Frame Lines (Desktop) -->
+  <div class="hud-rails" aria-hidden="true">
+    <div class="hud-rail hud-rail--left"></div>
+    <div class="hud-rail hud-rail--right"></div>
+  </div>
+
+  <main class="page-wrapper">
+    <!-- ==================== 1. HERO SECTION ==================== -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <header class="hero__header">
+          <a href="#hero" class="hero__logo" aria-label="Arena Multimedia">
+            <img src="./assets/images/logo/arena-logo.svg" alt="Arena Multimedia" width="170" height="87" />
+          </a>
+        </header>
+
+        <div class="hero__grid">
+          <div class="hero__content" data-reveal>
+            <h1 class="hero__title">
+              BIẾN Ý TƯỞNG TRỞ THÀNH HIỆN THỰC CÙNG KHOÁ HỌC
+              <span class="text-primary">ANIMATION, VFX &amp; GAMING</span>
+            </h1>
+            <p class="hero__subtitle">
+              Chinh phục thế giới giải trí - Hãy chọn cho mình một hướng đi đặc biệt hơn để trở nên đắt giá hơn!
+            </p>
+            <a href="#register" class="btn-cta js-scroll-to">
+              <span>ĐĂNG KÝ TƯ VẤN</span>
+              <img src="./assets/images/icons/arrow-right.svg" alt="" class="btn-cta__arrow" width="16" height="15" />
+            </a>
+          </div>
+
+          <div class="hero__visual" data-reveal>
+            <div class="chamfer-frame chamfer-frame--hero">
+              <div class="hero__slider" id="heroSlider">
+                <img src="./assets/images/projects/project-1.webp" alt="Ratchet and Clank Rift Apart" class="hero__slide is-active" />
+                <img src="./assets/images/projects/project-2.webp" alt="Alita Battle Angel" class="hero__slide" />
+                <img src="./assets/images/projects/project-3.webp" alt="Avengers" class="hero__slide" />
+                <img src="./assets/images/projects/project-4.webp" alt="Doctor Strange" class="hero__slide" />
+                <img src="./assets/images/projects/project-5.webp" alt="Marvel Heroes" class="hero__slide" />
+              </div>
+              <div class="chamfer-frame__caption">
+                <span>Hình ảnh trong game Ratchet and Clank Rift Apart</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. 3 LÝ DO CHỌN KHÓA HỌC ==================== -->
+    <section class="section reasons" id="reasons">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div class="section-heading__eyebrow">
+            <span class="chevrons chevrons--left" aria-hidden="true"></span>
+            <span>3 lý do chọn khóa học</span>
+            <span class="chevrons chevrons--right" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-heading__title">ANIMATION, VFX &amp; GAMING (AVG)</h2>
+        </div>
+
+        <div class="reasons__grid">
+          <!-- Card 01 -->
+          <article class="reason-card" data-reveal>
+            <div class="reason-card__badge">01</div>
+            <div class="reason-card__body">
+              <span class="corner corner--tl" aria-hidden="true"></span>
+              <span class="corner corner--tr" aria-hidden="true"></span>
+              <span class="corner corner--bl" aria-hidden="true"></span>
+              <span class="corner corner--br" aria-hidden="true"></span>
+
+              <div class="reason-card__icon-wrap">
+                <span class="chevrons chevrons--sm-left" aria-hidden="true"></span>
+                <div class="reason-card__icon-box">
+                  <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="28" cy="28" r="18" stroke="#FBED23" stroke-width="2.5" />
+                    <circle cx="28" cy="28" r="6" fill="#FBED23" />
+                    <path d="M28 4V14M28 42V52M4 28H14M42 28H52" stroke="#FBED23" stroke-width="2.5" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <span class="chevrons chevrons--sm-right" aria-hidden="true"></span>
+              </div>
+
+              <h3 class="reason-card__title">KỸ NĂNG TOÀN DIỆN</h3>
+              <p class="reason-card__desc">
+                Khoá học AVG giúp bạn nâng cao kỹ năng một cách toàn diện để dễ dàng chinh phục ngành Giải trí - nơi mà "cơn khát" nhân lực luôn hiện hữu.
+              </p>
+              <div class="reason-card__divider" aria-hidden="true"></div>
+            </div>
+          </article>
+
+          <!-- Card 02 -->
+          <article class="reason-card" data-reveal>
+            <div class="reason-card__badge">02</div>
+            <div class="reason-card__body">
+              <span class="corner corner--tl" aria-hidden="true"></span>
+              <span class="corner corner--tr" aria-hidden="true"></span>
+              <span class="corner corner--bl" aria-hidden="true"></span>
+              <span class="corner corner--br" aria-hidden="true"></span>
+
+              <div class="reason-card__icon-wrap">
+                <span class="chevrons chevrons--sm-left" aria-hidden="true"></span>
+                <div class="reason-card__icon-box">
+                  <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <circle cx="28" cy="28" r="13" stroke="#FBED23" stroke-width="2.5" />
+                    <path d="M28 7V12M28 44V49M7 28H12M44 28H49M13.15 13.15L16.7 16.7M39.3 39.3L42.85 42.85M42.85 13.15L39.3 16.7M16.7 39.3L13.15 42.85" stroke="#FBED23" stroke-width="2.5" stroke-linecap="round" />
+                    <path d="M28 21V28L33 31" stroke="#FBED23" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <span class="chevrons chevrons--sm-right" aria-hidden="true"></span>
+              </div>
+
+              <h3 class="reason-card__title">TIẾT KIỆM THỜI GIAN VÀ CHI PHÍ</h3>
+              <p class="reason-card__desc">
+                Với việc học tập tập trung, bạn sẽ cắt giảm được thời gian và chi phí không cần thiết cho các môn học không liên quan.
+              </p>
+              <div class="reason-card__divider" aria-hidden="true"></div>
+            </div>
+          </article>
+
+          <!-- Card 03 -->
+          <article class="reason-card" data-reveal>
+            <div class="reason-card__badge">03</div>
+            <div class="reason-card__body">
+              <span class="corner corner--tl" aria-hidden="true"></span>
+              <span class="corner corner--tr" aria-hidden="true"></span>
+              <span class="corner corner--bl" aria-hidden="true"></span>
+              <span class="corner corner--br" aria-hidden="true"></span>
+
+              <div class="reason-card__icon-wrap">
+                <span class="chevrons chevrons--sm-left" aria-hidden="true"></span>
+                <div class="reason-card__icon-box">
+                  <svg viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M20 44H36M22 38H34M28 8C19.7 8 13 14.7 13 23C13 28.4 15.9 33.1 20.2 35.7C21.3 36.4 22 37.5 22 38.8V39H34V38.8C34 37.5 34.7 36.4 35.8 35.7C40.1 33.1 43 28.4 43 23C43 14.7 36.3 8 28 8Z" stroke="#FBED23" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M28 16L30.2 21.2L35.8 21.7L31.5 25.4L32.8 31L28 28L23.2 31L24.5 25.4L20.2 21.7L25.8 21.2L28 16Z" fill="#FBED23" />
+                  </svg>
+                </div>
+                <span class="chevrons chevrons--sm-right" aria-hidden="true"></span>
+              </div>
+
+              <h3 class="reason-card__title">TĂNG HIỆU QUẢ HỌC TẬP</h3>
+              <p class="reason-card__desc">
+                Các lớp học được thiết kế để bạn có thể ngay lập tức áp dụng kiến thức đã học vào thực tế, giúp củng cố và nâng cao kỹ năng một cách hiệu quả.
+              </p>
+              <div class="reason-card__divider" aria-hidden="true"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. KHÓA HỌC AVG DÀNH CHO AI ==================== -->
+    <section class="section audience" id="audience">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div class="section-heading__eyebrow">
+            <span class="chevrons chevrons--left" aria-hidden="true"></span>
+            <span>Khóa học AVG</span>
+            <span class="chevrons chevrons--right" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-heading__title">DÀNH CHO AI</h2>
+        </div>
+
+        <div class="audience__grid">
+          <ul class="audience__list" data-reveal>
+            <li class="audience-item">
+              <div class="audience-item__num">001</div>
+              <div class="audience-item__box">
+                <p>Yêu Game, thích tạo ra các kỹ xảo và muốn sáng tạo các nhân vật sống động.</p>
+                <span class="audience-item__stripes" aria-hidden="true"></span>
+              </div>
+            </li>
+            <li class="audience-item">
+              <div class="audience-item__num">002</div>
+              <div class="audience-item__box">
+                <p>Đam mê các tựa Game, bộ phim "bom tấn", muốn có đủ kỹ năng để được làm cùng các ekip lớn.</p>
+                <span class="audience-item__stripes" aria-hidden="true"></span>
+              </div>
+            </li>
+            <li class="audience-item">
+              <div class="audience-item__num">003</div>
+              <div class="audience-item__box">
+                <p>Muốn gia nhập ngành Giải trí, đặc biệt muốn trở thành những chuyên gia về Kỹ xảo, Hoạt hình và Game.</p>
+                <span class="audience-item__stripes" aria-hidden="true"></span>
+              </div>
+            </li>
+            <li class="audience-item">
+              <div class="audience-item__num">004</div>
+              <div class="audience-item__box">
+                <p>Muốn xây dựng thêm những kỹ năng toàn diện, được đào tạo bài bản và được cấp bằng quốc tế.</p>
+                <span class="audience-item__stripes" aria-hidden="true"></span>
+              </div>
+            </li>
+            <li class="audience-item">
+              <div class="audience-item__num">005</div>
+              <div class="audience-item__box">
+                <p>Dám trở thành "người dẫn đường", chuyên gia - nhà sáng tạo nội dung truyền thông - giải trí thời đại số.</p>
+                <span class="audience-item__stripes" aria-hidden="true"></span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="audience__visual" data-reveal>
+            <div class="chamfer-frame">
+              <img src="./assets/images/audience/star-wars.png" alt="Star Wars Jedi: Fallen Order" loading="lazy" />
+              <div class="chamfer-frame__caption">
+                <span>Hình ảnh trong game Star Wars Jedi: Fallen Order</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. BẠN SẼ TRỞ THÀNH (12 NGHỀ NGHIỆP) ==================== -->
+    <section class="section careers" id="careers">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div class="section-heading__eyebrow">
+            <span class="chevrons chevrons--left" aria-hidden="true"></span>
+            <span class="section-heading__title--inline">BẠN SẼ TRỞ THÀNH</span>
+            <span class="chevrons chevrons--right" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="careers__grid" id="careersGrid" data-reveal>
+          <article class="career-card">
+            <div class="career-card__num">001</div>
+            <div class="career-card__img"><img src="./assets/images/careers/career-01.webp" alt="3D Modeler" loading="lazy" /></div>
+            <h3 class="career-card__title">3D Modeler</h3>
+            <p class="career-card__sub">Người xây dựng mô hình 3D</p>
+          </article>
+          <article class="career-card">
+            <div class="career-card__num">002</div>
+            <div class="career-card__img"><img src="./assets/images/careers/career-02.webp" alt="Character Designer" loading="lazy" /></div>
+            <h3 class="career-card__title">Character Designer</h3>
+            <p class="career-card__sub">Nhà thiết kế nhân vật</p>
+          </article>
+          <article class="career-card">
+            <div class="career-card__num">003</div>
+            <div class="career-card__img"><img src="./assets/images/careers/career-03.webp" alt="3D Sculpting Artist" loading="lazy" /></div>
+            <h3 class="career-card__title">3D Sculpting Artist</h3>
+            <p class="career-card__sub">Nghệ sĩ điêu khắc 3D</p>
+          </article>
+          <article class="career-card">
+            <div class="career-card__num">004</div>
+            <div class="career-card__img"><img src="./assets/images/careers/career-04.webp" alt="Digital Media Producer" loading="lazy" /></div>
+            <h3 class="career-card__title">Digital Media Producer</h3>
+            <p class="career-card__sub">Nhà sản xuất truyền thông kỹ thuật số</p>
+          </article>
+          <article class="career-card">
+            <div class="career-card__num">005</div>
+            <div class="career-card__img"><img src="./assets/images/careers/career-05.webp" alt="Digital Filmmaker" loading="lazy" /></div>
+            <h3 class="career-card__title">Digital Filmmaker</h3>
+            <p class="career-card__sub">Nhà làm phim kỹ thuật số</p>
+          </article>
+          <article class="career-card">
+            <div class="career-card__num">006</div>
+            <div class="career-card__img"><img src="./assets/images/careers/career-06.webp" alt="3D Animator" loading="lazy" /></div>
+            <h3 class="career-card__title">3D Animator</h3>
+            <p class="career-card__sub">Người làm hoạt hình 3D</p>
+          </article>
+          <article class="career-card">
+            <div class="career-card__num">007</div>
+            <div class="career-card__img"><img src="./assets/images/careers/career-07.webp" alt="3D Product Designer" loading="lazy" /></div>
+            <h3 class="career-card__title">3D Product Designer</h3>
+            <p class="career-card__sub">Nhà thiết kế sản phẩm 3D</p>
+          </article>
+          <article class="career-card">
+            <div class="career-card__num">008</div>
+            <div class="career-card__img"><img src="./assets/images/careers/career-08.webp" alt="Rigging Artist" loading="lazy" /></div>
+            <h3 class="career-card__title">Rigging Artist</h3>
+            <p class="career-card__sub">Nghệ sĩ gắn xương nhân vật 3D</p>
+          </article>
+          <article class="career-card">
+            <div class="career-card__num">009</div>
+            <div class="career-card__img"><img src="./assets/images/careers/career-09.webp" alt="Game Designer" loading="lazy" /></div>
+            <h3 class="career-card__title">Game Designer</h3>
+            <p class="career-card__sub">Nhà thiết kế trò chơi</p>
+          </article>
+          <article class="career-card">
+            <div class="career-card__num">010</div>
+            <div class="career-card__img"><img src="./assets/images/careers/career-10.webp" alt="Level Designer" loading="lazy" /></div>
+            <h3 class="career-card__title">Level Designer</h3>
+            <p class="career-card__sub">Nhà thiết kế cấp độ trò chơi</p>
+          </article>
+          <article class="career-card">
+            <div class="career-card__num">011</div>
+            <div class="career-card__img"><img src="./assets/images/careers/career-11.webp" alt="Environment Artist" loading="lazy" /></div>
+            <h3 class="career-card__title">Environment Artist</h3>
+            <p class="career-card__sub">Họa sĩ thiết kế môi trường trò chơi</p>
+          </article>
+          <article class="career-card">
+            <div class="career-card__num">012</div>
+            <div class="career-card__img"><img src="./assets/images/careers/career-12.webp" alt="UI Designer for Games" loading="lazy" /></div>
+            <h3 class="career-card__title">UI Designer for Games</h3>
+            <p class="career-card__sub">Nhà thiết kế giao diện người dùng</p>
+          </article>
+        </div>
+
+        <p class="careers__more" data-reveal>Và còn rất nhiều ngành nghề khác nữa ...</p>
+      </div>
+    </section>
+
+    <!-- ==================== 5. MỞ KHOÁ "FULL" KỸ NĂNG ==================== -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div class="section-heading__eyebrow">
+            <span class="chevrons chevrons--left" aria-hidden="true"></span>
+            <span>MỞ KHOÁ "FULL" KỸ NĂNG</span>
+            <span class="chevrons chevrons--right" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-heading__title">VỚI CHUYÊN GIA TRONG NGÀNH</h2>
+        </div>
+
+        <div class="skills__layout" data-reveal>
+          <div class="skills__col skills__col--left">
+            <article class="skill-card skill-card--right">
+              <div class="skill-card__num">01</div>
+              <p class="skill-card__text">Trau dồi kỹ năng lên ý tưởng, phát triển và kể chuyện để biến các ý tưởng thành hiện thực một cách trực quan.</p>
+            </article>
+            <article class="skill-card skill-card--right">
+              <div class="skill-card__num">03</div>
+              <p class="skill-card__text">Tìm hiểu cách tạo FX nhân vật và mô phỏng chúng.</p>
+            </article>
+            <article class="skill-card skill-card--right">
+              <div class="skill-card__num">05</div>
+              <p class="skill-card__text">Tìm hiểu toàn bộ quá trình làm phim hiệu ứng hình ảnh, từ lập kế hoạch tiền sản xuất đến chỉnh sửa hậu kỳ và tích hợp hiệu ứng.</p>
+            </article>
+          </div>
+
+          <div class="skills__center">
+            <div class="skills__visual">
+              <img src="./assets/images/skills/centerpiece.png" alt="Kỹ năng chuyên gia AVG" loading="lazy" />
+            </div>
+            <article class="skill-card skill-card--center">
+              <div class="skill-card__num">07</div>
+              <p class="skill-card__text">Nắm vững việc tạo hiệu ứng hình ảnh với Houdini, một phần mềm hiệu ứng và hoạt hình 3D theo quy trình mạnh mẽ, khám phá các khả năng của nó để tạo hiệu ứng hình ảnh tuyệt đẹp.</p>
+            </article>
+          </div>
+
+          <div class="skills__col skills__col--right">
+            <article class="skill-card skill-card--left">
+              <div class="skill-card__num">02</div>
+              <p class="skill-card__text">Hiểu những kiến thức cơ bản về VFX &amp; Thiết kế 3D.</p>
+            </article>
+            <article class="skill-card skill-card--left">
+              <div class="skill-card__num">04</div>
+              <p class="skill-card__text">Tìm hiểu cách thiết kế giao diện người dùng trực quan &amp; hấp dẫn được điều chỉnh để nâng cao trải nghiệm chơi Game.</p>
+            </article>
+            <article class="skill-card skill-card--left">
+              <div class="skill-card__num">06</div>
+              <p class="skill-card__text">Tìm hiểu những kiến thức cơ bản về Nuke, một phần mềm tổng hợp tiêu chuẩn công nghiệp, hiểu giao diện, công cụ và chức năng cơ bản của nó.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. CHƯƠNG TRÌNH 4 KỲ HỌC CHUYÊN SÂU ==================== -->
+    <section class="section curriculum" id="curriculum">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div class="section-heading__eyebrow">
+            <span class="chevrons chevrons--left" aria-hidden="true"></span>
+            <span>ĐỒ ÁN "XỊN" HỌC VIÊN LÀM</span>
+            <span class="chevrons chevrons--right" aria-hidden="true"></span>
+          </div>
+          <h2 class="section-heading__title">CÙNG 4 KỲ HỌC CHUYÊN SÂU</h2>
+        </div>
+
+        <div class="curriculum__tabs" role="tablist" aria-label="Chọn học kỳ" id="curriculumTabs">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-sem="0">HỌC KÌ 1 ▸</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-sem="1">HỌC KÌ 2 ▸</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-sem="2">HỌC KÌ 3 ▸</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-sem="3">HỌC KÌ 4A ▸</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-sem="4">HỌC KÌ 4B ▸</button>
+        </div>
+
+        <div class="curriculum__panel" id="curriculumPanel" data-reveal>
+          <!-- Content rendered by JS from curriculumData -->
+        </div>
+
+        <div class="curriculum__mobile-nav">
+          <button type="button" class="nav-square-btn" id="semPrevBtn" aria-label="Học kỳ trước">‹</button>
+          <button type="button" class="nav-square-btn is-primary" id="semNextBtn" aria-label="Học kỳ tiếp theo">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. ĐỒ ÁN "XỊN" HỌC VIÊN LÀM (SHOWCASE) ==================== -->
+    <section class="section showcase" id="showcase">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div class="section-heading__eyebrow">
+            <span class="chevrons chevrons--left" aria-hidden="true"></span>
+            <span class="section-heading__title--inline">ĐỒ ÁN "XỊN" HỌC VIÊN LÀM</span>
+            <span class="chevrons chevrons--right" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="showcase__carousel" data-reveal>
+          <button type="button" class="showcase__arrow showcase__arrow--prev" id="projPrevBtn" aria-label="Đồ án trước">
+            <span aria-hidden="true">«</span>
+          </button>
+
+          <div class="showcase__track" id="showcaseTrack">
+            <!-- Rendered by JS -->
+          </div>
+
+          <button type="button" class="showcase__arrow showcase__arrow--next" id="projNextBtn" aria-label="Đồ án tiếp theo">
+            <span aria-hidden="true">»</span>
+          </button>
+        </div>
+
+        <div class="showcase__dots" id="showcaseDots" aria-label="Điều hướng slide"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. ĐĂNG KÝ TƯ VẤN MIỄN PHÍ ==================== -->
+    <section class="section register" id="register">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <div class="section-heading__eyebrow">
+            <span class="chevrons chevrons--left" aria-hidden="true"></span>
+            <span class="section-heading__title--inline">ĐĂNG KÝ TƯ VẤN MIỄN PHÍ</span>
+            <span class="chevrons chevrons--right" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="register__grid">
+          <!-- Left: Singapore Promo -->
+          <div class="promo-card" data-reveal>
+            <div class="promo-card__visual">
+              <img src="./assets/images/promo/imgPngtreeLoveSingaporeMerlionStatue148764091.png" alt="Khám phá Singapore" class="promo-card__merlion" loading="lazy" />
+              <div class="promo-card__offer">
+                <span class="promo-card__tag">Tặng</span>
+                <div class="promo-card__num-row">
+                  <span class="promo-card__big-num">50</span>
+                  <span class="promo-card__unit">suất</span>
+                </div>
+                <span class="promo-card__sub">KHÁM PHÁ</span>
+              </div>
+            </div>
+            <div class="promo-card__city">SINGAPORE</div>
+            <div class="promo-card__meta">
+              <div class="promo-card__price-box">
+                <span class="promo-card__price-label">Trị giá</span>
+                <span class="promo-card__price-val">21.000.000</span>
+                <span class="promo-card__currency">VNĐ</span>
+              </div>
+              <div class="promo-card__date">
+                <span>Áp dụng từ</span>
+                <strong>01/07 - 31/07</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Consultation Form -->
+          <div class="form-card" data-reveal>
+            <p class="form-card__intro">
+              Vẫn còn rất nhiều câu hỏi khiến bạn băn khoăn? Vậy thì ngại gì mà không đặt lịch tư vấn ngay hôm nay!
+            </p>
+
+            <form id="consultForm" class="consult-form" novalidate>
+              <div class="form-group">
+                <span class="form-group__icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 7a7 7 0 0 1 14 0H3Z"/></svg>
+                </span>
+                <input type="text" name="fullName" id="fullName" placeholder="Họ và tên" required />
+              </div>
+
+              <div class="form-group form-group--phone">
+                <span class="form-group__icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="currentColor"><path d="M3.5 2A1.5 1.5 0 0 0 2 3.5C2 11.5 8.5 18 16.5 18a1.5 1.5 0 0 0 1.5-1.5v-2.6a1.5 1.5 0 0 0-1.2-1.47l-2.6-.52a1.5 1.5 0 0 0-1.45.55l-.95 1.18a11.1 11.1 0 0 1-5.44-5.44l1.18-.95a1.5 1.5 0 0 0 .55-1.45l-.52-2.6A1.5 1.5 0 0 0 6.1 2H3.5Z"/></svg>
+                </span>
+                <span class="form-group__prefix">+84</span>
+                <input type="tel" name="phone" id="phone" placeholder="Số điện thoại" required />
+              </div>
+
+              <div class="form-group">
+                <span class="form-group__icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="currentColor"><path d="M3 4a2 2 0 0 0-2 2v1.16l9 4.5 9-4.5V6a2 2 0 0 0-2-2H3Zm16 5.4-8.55 4.28a1 1 0 0 1-.9 0L1 9.4V14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9.4Z"/></svg>
+                </span>
+                <input type="email" name="email" id="email" placeholder="Email" required />
+              </div>
+
+              <div class="form-group form-group--select">
+                <span class="form-group__icon" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 2a6 6 0 0 0-6 6c0 4.2 6 10 6 10s6-5.8 6-10a6 6 0 0 0-6-6Zm0 8.5A2.5 2.5 0 1 1 10 5.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+                </span>
+                <select name="campus" id="campus" required>
+                  <option value="" disabled selected>Địa điểm nhận tư vấn</option>
+                  <optgroup label="HÀ NỘI">
+                    <option value="HN - 80 Trúc Khê">80 Trúc Khê, Đống Đa, Hà Nội</option>
+                    <option value="HN - D29 Phạm Văn Bạch">D29 Phạm Văn Bạch, Cầu Giấy, Hà Nội</option>
+                    <option value="HN - 110 Trần Phú">110 Trần Phú, Hà Đông, Hà Nội</option>
+                  </optgroup>
+                  <optgroup label="TP.HCM">
+                    <option value="HCM - 212-214 Nguyễn Đình Chiểu">212-214 Nguyễn Đình Chiểu, Q.3, TP.HCM</option>
+                    <option value="HCM - 43R/12 Hồ Văn Huê">43R/12 Hồ Văn Huê, Phú Nhuận, TP.HCM</option>
+                    <option value="HCM - Số 6 Tân Kỳ Tân Quý">Số 6 Tân Kỳ Tân Quý, Tân Bình, TP.HCM</option>
+                    <option value="HCM - 136 Lê Tuấn Mậu">136 Lê Tuấn Mậu, Q.6, TP.HCM</option>
+                  </optgroup>
+                </select>
+              </div>
+
+              <div class="form-feedback" id="formFeedback" role="alert" aria-live="polite"></div>
+
+              <button type="submit" class="btn-cta btn-cta--submit">
+                <span>ĐẶT LỊCH TƯ VẤN</span>
+                <img src="./assets/images/icons/arrow-right.svg" alt="" class="btn-cta__arrow" width="16" height="15" />
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. FOOTER ==================== -->
+    <footer class="footer" id="footer">
+      <div class="container">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <p class="footer__tagline">HỆ THỐNG ĐÀO TẠO THIẾT KẾ, KỸ XẢO 3D &amp; GAME</p>
+            <p class="footer__brand-name">ARENA MULTIMEDIA</p>
+          </div>
+          <div class="footer__logo">
+            <img src="./assets/images/logo/arena-logo.svg" alt="Arena Multimedia" width="170" height="87" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="footer__group">
+          <h3 class="footer__city">HÀ NỘI</h3>
+          <div class="footer__campuses footer__campuses--3">
+            <div class="campus-item">
+              <p>80 Trúc Khê, P.Láng Hạ, Q.Đống Đa</p>
+              <p>Tel: <a href="tel:18001542">1800 1542</a></p>
+              <p>Email: <a href="mailto:arena2@aprotrain.com">arena2@aprotrain.com</a></p>
+            </div>
+            <div class="campus-item">
+              <p>D29 Phạm Văn Bạch, P.Yên Hòa, Q.Cầu Giấy</p>
+              <p>Tel: <a href="tel:18001542">1800 1542</a></p>
+              <p>Email: <a href="mailto:arena2@aprotrain.com">arena2@aprotrain.com</a></p>
+            </div>
+            <div class="campus-item">
+              <p>110 Trần Phú, P. Mộ Lao, Q. Hà Đông</p>
+              <p>Tel: <a href="tel:18001542">1800 1542</a></p>
+              <p>Email: <a href="mailto:arena2@aprotrain.com">arena2@aprotrain.com</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__group">
+          <h3 class="footer__city">TP.HCM</h3>
+          <div class="footer__campuses footer__campuses--4">
+            <div class="campus-item">
+              <p>212-214 Nguyễn Đình Chiểu, P.6, Q.3</p>
+              <p>Tel: <a href="tel:18001525">1800 1525</a></p>
+              <p>Email: <a href="mailto:arena@aprotrain.com">arena@aprotrain.com</a></p>
+            </div>
+            <div class="campus-item">
+              <p>43R/12 Hồ Văn Huê, P.9, Q.Phú Nhuận</p>
+              <p>Tel: <a href="tel:18006325">1800 6325</a></p>
+              <p>Email: <a href="mailto:arena@aprotrain.com">arena@aprotrain.com</a></p>
+            </div>
+            <div class="campus-item">
+              <p>Số 6 Tân Kỳ Tân Quý (gần Etown), P15, Q.Tân Bình</p>
+              <p>Tel: <a href="tel:18001074">1800 1074</a></p>
+              <p>Email: <a href="mailto:arena@aprotrain.com">arena@aprotrain.com</a></p>
+            </div>
+            <div class="campus-item">
+              <p>136 Lê Tuấn Mậu, P.13, Q.6</p>
+              <p>Tel: <a href="tel:18002046">1800 2046</a></p>
+              <p>Email: <a href="mailto:arena@aprotrain.com">arena@aprotrain.com</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom-stripes" aria-hidden="true"></div>
+    </footer>
+  </main>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
